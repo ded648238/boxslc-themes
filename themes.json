@@ -1,0 +1,27 @@
+[
+  {
+    "id": "next",
+    "name": "Next",
+    "description": "Футуристичная тема — тёмный фон с неоновым голубым и фиолетовым",
+    "author": "BoxSLC",
+    "version": "1.0",
+    "colors": {
+      "primary": "#00E5FF",
+      "secondary": "#B388FF",
+      "surface": "#0B0B1A",
+      "background": "#070712",
+      "card": "#12122A",
+      "accent": "#7C4DFF",
+      "app_bar": "#0B0B1A",
+      "on_primary": "#000000",
+      "on_secondary": "#FFFFFF",
+      "on_surface": "#E0E0FF",
+      "error": "#FF5252",
+      "success": "#69F0AE",
+      "warning": "#FFD740",
+      "border_radius": 16,
+      "is_dark": true
+    },
+    "is_builtin": false
+  }
+]
